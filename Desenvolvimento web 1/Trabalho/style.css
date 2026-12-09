@@ -637,7 +637,7 @@ select.campo__input,
 
 .lista-times__grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--esp-5);
 }
 
@@ -760,6 +760,7 @@ select.campo__input,
 }
 
 .card-time__linha dt {
+    flex-shrink: 0;
     color: var(--cor-cinza-500);
 }
 
@@ -767,6 +768,7 @@ select.campo__input,
     font-weight: var(--peso-semibold);
     text-align: right;
     color: var(--cor-cinza-900);
+    overflow-wrap: anywhere;
 }
 
 .card-time__apagar {
@@ -802,7 +804,7 @@ select.campo__input,
 /* ≥ 640px */
 @media (min-width: 40rem) {
     .lista-times__grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
