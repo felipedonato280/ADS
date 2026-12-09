@@ -1,91 +1,270 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CRUD simples para cadastrar, filtrar e apagar times da NFL, com informações sobre a liga.">
     <title>NFL Teams</title>
     <link rel="stylesheet" href="https://meyerweb.com/eric/tools/css/reset/reset.css">
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div id="div-logo">
-                <div id="favicon-logo">
-                    <p>N</p>
-                </div>
-                <p id="nome-logo">NFL Teams</p>
-            </div>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
-            <div id="div-links">
-                <ul>
-                    <li>Sobre a NFL</li>
-                    <li>Conferências</li>
-                    <li>Gerenciar times</li>
-                </ul>
-            </div>
+    <header class="header">
+        <nav class="navbar" aria-label="Navegação principal">
+            <a class="navbar__marca" href="#inicio">
+                <span class="navbar__logo" aria-hidden="true">N</span>
+                <span class="navbar__nome">NFL Teams</span>
+            </a>
 
-            <div>
-                <a href="#Gerenciar-times">Cadastrar time</a>
-            </div>
+            <ul class="navbar__links">
+                <li><a class="navbar__link" href="#sobre">Sobre a NFL</a></li>
+                <li><a class="navbar__link" href="#conferencias">Conferências</a></li>
+                <li><a class="navbar__link" href="#gerenciar-times">Gerenciar times</a></li>
+            </ul>
+
+            <a class="btn btn--escuro navbar__cta" href="#gerenciar-times">Cadastrar time</a>
         </nav>
     </header>
 
-    <main>
-        <section id="Sobre-NFL">
-            
-            <p>Desenvolvimento web 1 · 4&ordm Semestre</p>
+    <main id="conteudo">
+        <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+            <div class="hero__texto">
+                <p class="hero__etiqueta">Desenvolvimento Web 1 · 4º Semestre</p>
+                <h1 class="hero__titulo" id="hero-titulo">Cadastre e organize os times da NFL</h1>
+                <p class="hero__descricao">
+                    Um CRUD simples para registrar franquias, filtrar por conferência e apagar um time ou todos de uma vez.
+                    Aproveite para conhecer como a liga funciona.
+                </p>
 
-            <h1>Cadastre e organize os times da NFL</h1>
-
-            <p>Um CRUD simples para registrar franquias, filtrar por conferência e apagar um time ou todos de uma vez. Aproveite para conhecer como a liga funciona.</p>
-
-            <div>
-                <div>
-                    <a href="#Gerenciar-times">Cadastrar time</a>
-                </div>
-                <div>
-                    <a href="#Conferencias">Conhecer a NFL</a>
-                </div>
-            </div>
-            
-
-            <div>
-                <div>
-                    <p>32</p>
-                    <p>Times</p>
-                </div>
-
-                <div>
-                    <p>2</p>
-                    <p>Conferências</p>
-                </div>
-
-                <div>
-                    <p>8</p>
-                    <p>Divisões</p>
-                </div>
-
-                <div>
-                    <p>60</p>
-                    <p>Edições do Super Bowl</p>
+                <div class="hero__acoes">
+                    <a class="btn btn--primario" href="#gerenciar-times">Cadastrar time</a>
+                    <a class="btn btn--contorno-claro" href="#sobre">Conhecer a NFL</a>
                 </div>
             </div>
 
+            <ul class="hero__estatisticas">
+                <li class="estatistica">
+                    <span class="estatistica__numero">32</span>
+                    <span class="estatistica__rotulo">Times</span>
+                </li>
+                <li class="estatistica">
+                    <span class="estatistica__numero">2</span>
+                    <span class="estatistica__rotulo">Conferências</span>
+                </li>
+                <li class="estatistica">
+                    <span class="estatistica__numero">8</span>
+                    <span class="estatistica__rotulo">Divisões</span>
+                </li>
+                <li class="estatistica">
+                    <span class="estatistica__numero">60</span>
+                    <span class="estatistica__rotulo">Edições do Super Bowl</span>
+                </li>
+            </ul>
         </section>
 
-        <section id="Conferencias">
+        <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+            <header class="secao__cabecalho">
+                <p class="secao__etiqueta">Sobre a NFL</p>
+                <h2 class="secao__titulo" id="sobre-titulo">A liga de futebol americano mais assistida do mundo</h2>
+                <p class="secao__descricao">
+                    A NFL surgiu em 1920 e hoje reúne 32 franquias dos Estados Unidos.
+                    A cada temporada, os times disputam a classificação para os playoffs até a grande final.
+                </p>
+            </header>
 
+            <ul class="sobre__cards">
+                <li class="card-info">
+                    <p class="card-info__numero">32</p>
+                    <h3 class="card-info__titulo">Times</h3>
+                    <p class="card-info__texto">A liga reúne 32 franquias, divididas em duas conferências: AFC e NFC.</p>
+                </li>
+                <li class="card-info">
+                    <p class="card-info__numero">8</p>
+                    <h3 class="card-info__titulo">Divisões</h3>
+                    <p class="card-info__texto">Cada conferência tem quatro divisões (East, North, South e West) com quatro times cada.</p>
+                </li>
+                <li class="card-info">
+                    <p class="card-info__numero">1967</p>
+                    <h3 class="card-info__titulo">Super Bowl</h3>
+                    <p class="card-info__texto">A grande final da temporada, disputada desde 1967 entre os campeões da AFC e da NFC.</p>
+                </li>
+            </ul>
         </section>
 
-        <section id="Gerenciar-times">
+        <section class="conferencias" id="conferencias" aria-labelledby="conferencias-titulo">
+            <h2 class="sr-only" id="conferencias-titulo">Conferências e divisões</h2>
 
+            <article class="conferencia conferencia--afc">
+                <header class="conferencia__cabecalho">
+                    <h3 class="conferencia__sigla">AFC</h3>
+                    <p class="conferencia__nome">American Football Conference</p>
+                </header>
+                <ul class="conferencia__divisoes">
+                    <li class="divisao">AFC East</li>
+                    <li class="divisao">AFC North</li>
+                    <li class="divisao">AFC South</li>
+                    <li class="divisao">AFC West</li>
+                </ul>
+            </article>
+
+            <article class="conferencia conferencia--nfc">
+                <header class="conferencia__cabecalho">
+                    <h3 class="conferencia__sigla">NFC</h3>
+                    <p class="conferencia__nome">National Football Conference</p>
+                </header>
+                <ul class="conferencia__divisoes">
+                    <li class="divisao">NFC East</li>
+                    <li class="divisao">NFC North</li>
+                    <li class="divisao">NFC South</li>
+                    <li class="divisao">NFC West</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="gerenciador" id="gerenciar-times" aria-labelledby="gerenciador-titulo">
+            <header class="secao__cabecalho">
+                <p class="secao__etiqueta">Gerenciador</p>
+                <h2 class="secao__titulo" id="gerenciador-titulo">Cadastro de times</h2>
+            </header>
+
+            <div class="gerenciador__conteudo">
+                <form class="form-time" id="form-time">
+                    <h3 class="form-time__titulo">Trabalho 4º Semestre — Desenvolvimento Web 1</h3>
+
+                    <div class="form-time__corpo">
+                        <div class="campo">
+                            <label class="campo__label" for="nome-time">Nome do time</label>
+                            <input class="campo__input" type="text" id="nome-time" name="nome"
+                                   placeholder="Ex: San Francisco 49ers" maxlength="50" required>
+                        </div>
+
+                        <div class="campo">
+                            <label class="campo__label" for="localizacao">Localização</label>
+                            <input class="campo__input" type="text" id="localizacao" name="localizacao"
+                                   placeholder="Ex: Santa Clara, CA" maxlength="60" required>
+                        </div>
+
+                        <div class="campo">
+                            <label class="campo__label" for="ano-fundacao">Ano de fundação</label>
+                            <input class="campo__input" type="number" id="ano-fundacao" name="ano"
+                                   placeholder="Ex: 1946" min="1800" max="2026" required>
+                        </div>
+
+                        <div class="campo">
+                            <label class="campo__label" for="qtd-superbowls">Quantidade de Superbowls</label>
+                            <input class="campo__input" type="number" id="qtd-superbowls" name="superbowls"
+                                   placeholder="Ex: 5" min="0" max="100" required>
+                        </div>
+
+                        <div class="campo">
+                            <label class="campo__label" for="conferencia">Conferência</label>
+                            <select class="campo__input" id="conferencia" name="conferencia" required>
+                                <option value="" disabled selected>Selecione</option>
+                                <optgroup label="AFC">
+                                    <option value="AFC East">AFC East</option>
+                                    <option value="AFC North">AFC North</option>
+                                    <option value="AFC South">AFC South</option>
+                                    <option value="AFC West">AFC West</option>
+                                </optgroup>
+                                <optgroup label="NFC">
+                                    <option value="NFC East">NFC East</option>
+                                    <option value="NFC North">NFC North</option>
+                                    <option value="NFC South">NFC South</option>
+                                    <option value="NFC West">NFC West</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label class="campo__label" for="logo">Logo</label>
+                            <input class="campo__arquivo" type="file" id="logo" name="logo"
+                                   accept="image/png, image/svg+xml" aria-describedby="logo-ajuda">
+                            <small class="campo__ajuda" id="logo-ajuda">PNG ou SVG, até 2 MB</small>
+                        </div>
+
+                        <button class="btn btn--primario btn--bloco" type="submit" id="btn-salvar">Salvar</button>
+                    </div>
+                </form>
+
+                <div class="lista-times">
+                    <div class="lista-times__barra">
+                        <div class="lista-times__info">
+                            <h3 class="lista-times__titulo">Times cadastrados</h3>
+                            <p class="lista-times__contador" id="contador-times" aria-live="polite">0 times na lista</p>
+                        </div>
+
+                        <div class="lista-times__acoes">
+                            <div class="filtro">
+                                <label class="filtro__label" for="filtro-conferencia">Conferência:</label>
+                                <select class="filtro__select" id="filtro-conferencia">
+                                    <option value="todas">Todas</option>
+                                    <optgroup label="AFC">
+                                        <option value="AFC East">AFC East</option>
+                                        <option value="AFC North">AFC North</option>
+                                        <option value="AFC South">AFC South</option>
+                                        <option value="AFC West">AFC West</option>
+                                    </optgroup>
+                                    <optgroup label="NFC">
+                                        <option value="NFC East">NFC East</option>
+                                        <option value="NFC North">NFC North</option>
+                                        <option value="NFC South">NFC South</option>
+                                        <option value="NFC West">NFC West</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <button class="btn btn--perigo" type="button" id="btn-apagar-todos">Apagar todos</button>
+                        </div>
+                    </div>
+
+                    <p class="lista-times__vazio" id="mensagem-vazia" hidden>Nenhum time cadastrado ainda.</p>
+
+                    <ul class="lista-times__grid" id="lista-times"></ul>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>NFL Teams · Trabalho do 4&ordm Semestre — Desenvolvimento web 1</p>
-        <p>Projeto acadêmico. NFL e logos pertencem aos seus proprietários.</p>
+    <footer class="footer">
+        <p class="footer__texto">NFL Teams · Trabalho do 4º Semestre — Desenvolvimento Web 1</p>
+        <p class="footer__aviso">Projeto acadêmico. NFL e logos pertencem aos seus proprietários.</p>
     </footer>
+
+    <template id="template-card-time">
+        <li class="card-time" data-id="" data-conferencia="">
+            <div class="card-time__topo">
+                <div class="card-time__logo">
+                    <img class="card-time__img" src="" alt="" hidden>
+                    <span class="card-time__iniciais"></span>
+                </div>
+                <div class="card-time__identificacao">
+                    <h4 class="card-time__nome"></h4>
+                    <span class="card-time__conferencia"></span>
+                </div>
+            </div>
+
+            <dl class="card-time__detalhes">
+                <div class="card-time__linha">
+                    <dt>Localização</dt>
+                    <dd class="card-time__localizacao"></dd>
+                </div>
+                <div class="card-time__linha">
+                    <dt>Ano de fundação</dt>
+                    <dd class="card-time__ano"></dd>
+                </div>
+                <div class="card-time__linha">
+                    <dt>Superbowls</dt>
+                    <dd class="card-time__superbowls"></dd>
+                </div>
+            </dl>
+
+            <button class="btn btn--perigo btn--bloco card-time__apagar" type="button">Apagar</button>
+        </li>
+    </template>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
